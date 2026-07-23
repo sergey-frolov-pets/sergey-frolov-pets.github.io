@@ -28,7 +28,7 @@ description: >-                        # used by seo meta and the atom feed
   а также для тех, кто просто любит почитать что-нибудь интересное.
 
 # fill in the protocol & hostname for your site, e.g., 'https://username.github.io'
-url: 'https://www.s-f.one'
+url: 'https://www.sergey-frolov.ru'
 
 author: Sergey Frolov                  # change to your full name
 
@@ -40,7 +40,7 @@ twitter:
 
 social:
   name: Sergey Frolov                  # it will shows as the copyright owner in Footer
-  email: blog@s-f.one             # change to your email address
+  email: blog@sergey-frolov.ru             # change to your email address
   links:
     # The first element serves as the copyright owner's link
     - https://twitter.com/sergey_frolov      # change to your twitter homepage
